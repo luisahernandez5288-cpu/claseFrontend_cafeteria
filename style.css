@@ -5,21 +5,21 @@
 }
 
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: 'Times new roman', Tahoma, Geneva, Verdana, sans-serif;
   background-color: #faf7f2;
   color: #0d5820;
   display: flex;
   flex-direction: column;
-  min-height: 100vh;
+  min-height: 120vh;
 }
 .encabezado {
   background-color: #0d5820;
   color: #f5ebe0;
-  padding: 15px 30px;
+  padding: 15px 40px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 25px;
+  gap: 20px;
 }
 
 .logo {
@@ -55,7 +55,7 @@ body {
   display: flex;
   flex: 1;
   padding: 25px 30px;
-  gap: 30px;
+  gap: 20px;
   align-items: flex-start;
 }
 .barra-lateral {
@@ -133,19 +133,19 @@ body {
 .color-brownie { background-color: #250830; }
 
 .contenido-tarjeta {
-  padding: 15px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
   flex: 1;
 }
 
 .contenido-tarjeta h3 {
-  font-size: 1.1rem;
+  font-size: 1.2rem;
   margin-bottom: 6px;
 }
 
 .descripcion {
-  font-size: 0.85rem;
+  font-size: 0.80rem;
   color: #03300e;
   line-height: 1.4;
   margin-bottom: 12px;
@@ -185,9 +185,9 @@ body {
   color: #123b22;
   font-size: 0.75rem;
   font-weight: bold;
-  padding: 3px 8px;
+  padding: 4px 8px;
   border-radius: 4px;
-  margin-bottom: 6px;
+  margin-bottom: 5px;
 }
 
 .pie-pagina {
@@ -208,11 +208,11 @@ body {
 
 .columna-footer h3 {
   font-size: 1rem;
-  margin-bottom: 4px;
+  margin-bottom: 8px;
   color: #ffffff;
 }
 
 .columna-footer p {
-  font-size: 0.85rem;
+  font-size: 0.80rem;
   color: #d7ccc8;
 }
